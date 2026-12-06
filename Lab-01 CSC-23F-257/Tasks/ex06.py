@@ -1,0 +1,17 @@
+from selenium import webdriver
+import time
+driver = webdriver.Chrome()
+driver.maximize_window()
+driver.get("https://www.google.com")
+print("Title:", driver.title)
+print("URL:", driver.current_url)
+driver.get("https://www.wikipedia.org")
+print("Title:", driver.title)
+print("URL:", driver.current_url)
+driver.back()
+print("After Back:", driver.title)
+driver.forward()
+print("After Forward:", driver.title)
+driver.refresh()
+print("After Refresh:", driver.title)
+driver.quit()
